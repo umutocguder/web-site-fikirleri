@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "11Hopem Venture Lab — Yüksek Dönüşümlü Web Sitesi ve Micro-SaaS Fikirleri Bankası",
-  "author": "11Hopem <umutocgdr@gmail.com>",
+  "author": "11Hopem",
   "license": "Proprietary",
   "private": true,
   "scripts": {
